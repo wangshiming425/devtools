@@ -1,0 +1,8 @@
+spring:
+  profiles:
+    active: dev
+  alioss:
+    endpoint: ${spring.alioss.endpoint}
+    access-key-id: ${spring.alioss.access-key-id}
+    access-key-secret: ${spring.alioss.access-key-secret}
+    bucket-name: ${spring.alioss.bucket-name}
